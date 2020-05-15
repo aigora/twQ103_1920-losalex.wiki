@@ -19,9 +19,9 @@ La posición nos indica donde va cada letra seleccionada del fichero.La tipograf
 
 ##  MENÚ RESULTANTE EN CONSOLA (pantallazos de la consola en ejecución)
 A continuación mostraremos los resultados de las distintas opciones que pide la consola.
-- OPCIÓN 1
+- OPCIÓN 1 y 2 
 
-- OPCIÓN 2
+
 
 - OPCIÓN 3
 
