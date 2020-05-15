@@ -16,3 +16,4 @@ A continuación mostraremos los resultados de las distintas opciones que pide la
 
 ##  DIAGRAMA DE FLUJO (insertar diagrama de flujo, una forma de paso a paso para el usuario) 
 A modo de guía para el usuario de como usar el programa, mostramos el siguiente diagrama de flujo: 
+![](https://github.com/aigora/twQ103_1920-losalex/blob/master/DIAGRAMA%20DE%20FLUJO.png)
