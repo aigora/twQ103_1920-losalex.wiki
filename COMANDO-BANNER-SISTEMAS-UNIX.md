@@ -4,7 +4,7 @@ Bienvenidos a la WIKI de nuestro proyecto de la asignatura de informática en la
 
 El **objetivo** del programa es crear **banners de texto** de tamaño 6x6 con las palabras, **en minúscula**, suministradas por el usuario. El texto que solicite el programa al usuario no se excederá de los 25 caracteres y la tipografía a utilizar para los banners serán: **#, $, &**. 
 
-##  DESARROLLO DEL PROGRAMA (trozos del codigo, funcionalidad, etc)
+##  DESARROLLO DEL PROGRAMA 
 ### Uso de los ficheros. 
 Fichero "_Hashtag.txt_": En este fichero se encuentran almacenadas todas las letras del abecedario en forma de hashtag. Es un fichero de solo lectura.
 
@@ -17,7 +17,7 @@ La posición nos indica donde va cada letra seleccionada del fichero.La tipograf
 
 **3.void escritorenfichero(char texto[80], struct letrabanner cadenadebanners[100], int cont)**: El objetivo de esta función es imprimir en el fichero denominado **ficheroresultante.txt** la matriz 6X6 resultante,una vez que el usuario haya elegido la tipografía y el texto a exponer.Esta función recibe una cadena de caracteres, una estructura y un entero y devuelve un void. El texto es introducido por el usuario. El cont es la cantidad de veces que se lleva a cabo el programa.
 
-##  MENÚ RESULTANTE EN CONSOLA (pantallazos de la consola en ejecución)
+##  MENÚ RESULTANTE EN CONSOLA 
 A continuación mostraremos los resultados de las distintas opciones que pide la consola.
 - OPCIÓN 1 y 2 
 
@@ -35,6 +35,6 @@ A continuación mostraremos los resultados de las distintas opciones que pide la
 
 ![](https://github.com/aigora/twQ103_1920-losalex/blob/master/pantallazo%206.png)
 
-##  DIAGRAMA DE FLUJO (insertar diagrama de flujo, una forma de paso a paso para el usuario) 
+##  DIAGRAMA DE FLUJO 
 A modo de guía para el usuario de como usar el programa, mostramos el siguiente diagrama de flujo: 
 ![](https://github.com/aigora/twQ103_1920-losalex/blob/master/DIAGRAMA%20DE%20FLUJO.png)
