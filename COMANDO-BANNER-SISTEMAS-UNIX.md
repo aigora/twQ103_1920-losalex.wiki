@@ -10,11 +10,12 @@ Fichero "_Hashtag.txt_": En este fichero se encuentran almacenadas todas las let
 
 Fichero "*ficheroresultante.txt*": En este fichero se almacenarán todas las matrices con la tipografía y el texto seleccionado por el usuario. Es un fichero de solo escritura.
 ### Uso de las funciones:
-**1.void LeerTextoDeBanner**: El objetivo de esta función es buscar dentro del fichero **hashtag.txt** las letras introducidas por el usuario e introducirlas dentro de la matriz que se presentará al final del programa.Esta función recibe un entero y una estructura y devuelve un void. 
+**1.void LeerTextoDeBanner(int posicion, struct letrabanner cadenadebanners[100])**: El objetivo de esta función es buscar dentro del fichero **hashtag.txt** las letras introducidas por el usuario e introducirlas dentro de la matriz que se presentará al final del programa.Esta función recibe un entero y una estructura y devuelve un void. La posición nos indica donde va cada letra seleccionada del fichero.
 
-**2.void transformarletra**: Esta función recibe las letras de la funciona anterior (**Leertextodebanner**), en formato de matriz 6X6, y las transforma en la tipografía seleccionada por el usuario.Esta función recibe un entero, una estructura y una cadena de caracteres y devuelve un void.
+**2.void transformarletra(int posicion, struct letrabanner cadenadebanners[100], char tipograf)**: Esta función recibe las letras de la funciona anterior (**Leertextodebanner**), en formato de matriz 6X6, y las transforma en la tipografía seleccionada por el usuario.Esta función recibe un entero, una estructura y una cadena de caracteres y devuelve un void.
+La posición nos indica donde va cada letra seleccionada del fichero.La tipografía es una de las opciones introducidas por el usuario.
 
-**3.void escritorenfichero**: El objetivo de esta función es imprimir en el fichero denominado **ficheroresultante.txt** la matriz 6X6 resultante,una vez que el usuario haya elegido la tipografía y el texto a exponer.Esta función recibe una cadena de caracteres, una estructura y un entero y devuelve un void. 
+**3.void escritorenfichero(char texto[80], struct letrabanner cadenadebanners[100], int cont)**: El objetivo de esta función es imprimir en el fichero denominado **ficheroresultante.txt** la matriz 6X6 resultante,una vez que el usuario haya elegido la tipografía y el texto a exponer.Esta función recibe una cadena de caracteres, una estructura y un entero y devuelve un void. El texto es introducido por el usuario. El cont es la cantidad de veces que se lleva a cabo el programa.
 
 ##  MENÚ RESULTANTE EN CONSOLA (pantallazos de la consola en ejecución)
 A continuación mostraremos los resultados de las distintas opciones que pide la consola.
