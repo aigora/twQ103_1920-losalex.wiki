@@ -21,9 +21,19 @@ La posición nos indica donde va cada letra seleccionada del fichero.La tipograf
 A continuación mostraremos los resultados de las distintas opciones que pide la consola.
 - OPCIÓN 1 y 2 
 
+![](https://github.com/aigora/twQ103_1920-losalex/blob/master/pantallazo%201.png)
 
+![](https://github.com/aigora/twQ103_1920-losalex/blob/master/pantallazo%202.png)
+
+![](https://github.com/aigora/twQ103_1920-losalex/blob/master/pantallazo%203.png)
+
+![](https://github.com/aigora/twQ103_1920-losalex/blob/master/pantallazo%204.png)
+
+![](https://github.com/aigora/twQ103_1920-losalex/blob/master/pantallazo%205.png)
 
 - OPCIÓN 3
+
+![](https://github.com/aigora/twQ103_1920-losalex/blob/master/pantallazo%206.png)
 
 ##  DIAGRAMA DE FLUJO (insertar diagrama de flujo, una forma de paso a paso para el usuario) 
 A modo de guía para el usuario de como usar el programa, mostramos el siguiente diagrama de flujo: 
