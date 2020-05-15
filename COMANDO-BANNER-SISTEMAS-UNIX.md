@@ -5,7 +5,10 @@ Bienvenidos a la WIKI de nuestro proyecto de la asignatura de informática en la
 El **objetivo** del programa es crear **banners de texto** de tamaño 6x6 con las palabras, **en minúscula**, suministradas por el usuario. El texto que solicite el programa al usuario no se excederá de los 25 caracteres y la tipografía a utilizar para los banners serán: **#, $, &**. 
 
 ##  DESARROLLO DEL PROGRAMA (trozos del codigo, funcionalidad, etc)
-### 
+### Uso de los ficheros. 
+Fichero "_Hashtag.txt_": En este fichero se encuentran almacenadas todas las letras del abecedario en forma de hashtag. Es un fichero de solo lectura.
+
+Fichero "*ficheroresultante.txt*": En este fichero se almacenarán todas las matrices con la tipografía y el texto seleccionado por el usuario. Es un fichero de solo escritura.
 ### Uso de las funciones:
 **1.void LeerTextoDeBanner**: El objetivo de esta función es buscar dentro del fichero **hashtag.txt** las letras introducidas por el usuario e introducirlas dentro de la matriz que se presentará al final del programa.Esta función recibe un entero y una estructura y devuelve un void. 
 
