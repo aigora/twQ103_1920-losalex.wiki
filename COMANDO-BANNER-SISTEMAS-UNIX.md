@@ -4,7 +4,7 @@ Bienvenidos a la WIKI de nuestro proyecto de la asignatura de informática en la
 
 El **objetivo** del programa es crear **banners de texto** de tamaño 6x6 con las palabras, **en minúscula**, suministradas por el usuario. El texto que solicite el programa al usuario no se excederá de los 25 caracteres y la tipografía a utilizar para los banners serán: **#, $, &**. 
 
-##  DESARROLLO DEL PROGRAMA 
+## FUNCIONALIDADES DEL PROGRAMA 
 ### Uso de los ficheros. 
 Fichero "_Hashtag.txt_": En este fichero se encuentran almacenadas todas las letras del abecedario en forma de hashtag. Es un fichero de solo lectura.
 
