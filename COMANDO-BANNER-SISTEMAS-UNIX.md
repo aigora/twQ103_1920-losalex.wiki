@@ -1,6 +1,6 @@
 Bienvenidos a la WIKI de nuestro proyecto de la asignatura de informática en la Escuela Técnica Superior de Ingeniería y Diseño Industrial(UPM). El proyecto que presentaremos a continuación es un programa realizado con la aplicación "Dev C++" donde se usa lenguaje C. 
 
-                    ![](https://github.com/aigora/twQ103_1920-losalex/blob/master/logo.png)
+![](https://github.com/aigora/twQ103_1920-losalex/blob/master/logo.png)
 
 El **objetivo** del programa es crear **banners de texto** de tamaño 6x6 con las palabras, **en minúscula**, suministradas por el usuario. El texto que solicite el programa al usuario no se excederá de los 25 caracteres y la tipografía a utilizar para los banners serán: **#, $, &**. 
 
