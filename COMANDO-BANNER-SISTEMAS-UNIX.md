@@ -17,6 +17,11 @@ La posición nos indica donde va cada letra seleccionada del fichero.La tipograf
 
 **3.void escritorenfichero(char texto[80], struct letrabanner cadenadebanners[100], int cont)**: El objetivo de esta función es imprimir en el fichero denominado **ficheroresultante.txt** la matriz 6X6 resultante,una vez que el usuario haya elegido la tipografía y el texto a exponer.Esta función recibe una cadena de caracteres, una estructura y un entero y devuelve un void. El texto es introducido por el usuario. El cont es la cantidad de veces que se lleva a cabo el programa.
 
+##  DIAGRAMA DE FLUJO 
+A modo de guía para el usuario de como usar el programa, mostramos el siguiente diagrama de flujo: 
+
+![](https://github.com/aigora/twQ103_1920-losalex/blob/master/DIAGRAMA%20DE%20FLUJO.png)
+
 ##  MENÚ RESULTANTE EN CONSOLA 
 A continuación mostraremos los resultados de las distintas opciones que pide la consola.
 - OPCIÓN 1 y 2 
@@ -35,6 +40,3 @@ A continuación mostraremos los resultados de las distintas opciones que pide la
 
 ![](https://github.com/aigora/twQ103_1920-losalex/blob/master/pantallazo%206.png)
 
-##  DIAGRAMA DE FLUJO 
-A modo de guía para el usuario de como usar el programa, mostramos el siguiente diagrama de flujo: 
-![](https://github.com/aigora/twQ103_1920-losalex/blob/master/DIAGRAMA%20DE%20FLUJO.png)
