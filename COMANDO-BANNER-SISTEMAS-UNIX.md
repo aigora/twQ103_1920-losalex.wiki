@@ -5,7 +5,13 @@ Bienvenidos a la WIKI de nuestro proyecto de la asignatura de informática en la
 El **objetivo** del programa es crear **banners de texto** de tamaño 6x6 con las palabras, **en minúscula**, suministradas por el usuario. El texto que solicite el programa al usuario no se excederá de los 25 caracteres y la tipografía a utilizar para los banners serán: **#, $, &**. 
 
 ##  DESARROLLO DEL PROGRAMA (trozos del codigo, funcionalidad, etc)
-### Uso de las funciones
+### 
+### Uso de las funciones:
+**1.void LeerTextoDeBanner**: El objetivo de esta función es buscar dentro del fichero **hashtag.txt** las letras introducidas por el usuario e introducirlas dentro de la matriz que se presentará al final del programa.Esta función recibe un entero y una estructura y devuelve un void. 
+
+**2.void transformarletra**: Esta función recibe las letras de la funciona anterior (**Leertextodebanner**), en formato de matriz 6X6, y las transforma en la tipografía seleccionada por el usuario.Esta función recibe un entero, una estructura y una cadena de caracteres y devuelve un void.
+
+**3.void escritorenfichero**: El objetivo de esta función es imprimir en el fichero denominado **ficheroresultante.txt** la matriz 6X6 resultante,una vez que el usuario haya elegido la tipografía y el texto a exponer.Esta función recibe una cadena de caracteres, una estructura y un entero y devuelve un void. 
 
 ##  MENÚ RESULTANTE EN CONSOLA (pantallazos de la consola en ejecución)
 A continuación mostraremos los resultados de las distintas opciones que pide la consola.
