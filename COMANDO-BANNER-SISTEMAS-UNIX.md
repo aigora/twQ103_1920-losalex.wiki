@@ -5,6 +5,7 @@ Bienvenidos a la WIKI de nuestro proyecto de la asignatura de informática en la
 El **objetivo** del programa es crear **banners de texto** de tamaño 6x6 con las palabras, **en minúscula**, suministradas por el usuario. El texto que solicite el programa al usuario no se excederá de los 25 caracteres y la tipografía a utilizar para los banners serán: **#, $, &**. 
 
 ##  DESARROLLO DEL PROGRAMA (trozos del codigo, funcionalidad, etc)
+### Uso de las funciones
 
 ##  MENÚ RESULTANTE EN CONSOLA (pantallazos de la consola en ejecución)
 A continuación mostraremos los resultados de las distintas opciones que pide la consola.
