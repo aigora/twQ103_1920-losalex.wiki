@@ -8,7 +8,12 @@ El **objetivo** del programa es crear **banners de texto** de tamaño 6x6 con la
 ### Uso de los ficheros. 
 Fichero "_Hashtag.txt_": En este fichero se encuentran almacenadas todas las letras del abecedario en forma de hashtag. Es un fichero de solo lectura.
 
+![](https://github.com/aigora/twQ103_1920-losalex/blob/master/hashtagtxt.png)
+
 Fichero "*ficheroresultante.txt*": En este fichero se almacenarán todas las matrices con la tipografía y el texto seleccionado por el usuario. Es un fichero de solo escritura.
+
+https://github.com/aigora/twQ103_1920-losalex/blob/master/resultantetxt.png
+
 ### Uso de las funciones:
 **1.void LeerTextoDeBanner(int posicion, struct letrabanner cadenadebanners[100])**: El objetivo de esta función es buscar dentro del fichero **hashtag.txt** las letras introducidas por el usuario e introducirlas dentro de la matriz que se presentará al final del programa.Esta función recibe un entero y una estructura y devuelve un void. La posición nos indica donde va cada letra seleccionada del fichero.
 
